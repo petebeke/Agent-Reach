@@ -83,6 +83,22 @@ the new CI job goes red on its very first run with no PR having caused it.
 
 ## Overnight runs
 
+### Run of 2026-10-15 15:09 — ESCALATION-REFUSED
+
+- **Cycles:** 3 · **verdict:** `ESCALATION-REFUSED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+| 1 | **nothing** | 0 |  |
+| 2 | **nothing** | 0 |  |
+| 3 | **nothing** | 0 |  |
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
 ### Run of 2026-10-11 23:07 — POOL-BLOCKED
 
 - **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
