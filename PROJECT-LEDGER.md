@@ -83,6 +83,32 @@ the new CI job goes red on its very first run with no PR having caused it.
 
 ## Overnight runs
 
+### Run of 2026-11-25 17:09 — POOL-BLOCKED
+
+- **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-11-25 16:05 — POOL-BLOCKED
+
+- **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
 ### Run of 2026-11-25 01:44 — REMEDY-EXHAUSTED
 
 - **Cycles:** 1 · **verdict:** `REMEDY-EXHAUSTED`
