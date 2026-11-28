@@ -83,6 +83,45 @@ the new CI job goes red on its very first run with no PR having caused it.
 
 ## Overnight runs
 
+### Run of 2026-11-28 03:12 — POOL-BLOCKED
+
+- **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-11-28 01:58 — POOL-BLOCKED
+
+- **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-11-28 01:30 — POOL-BLOCKED
+
+- **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
 ### Run of 2026-11-28 00:09 — POOL-BLOCKED
 
 - **Cycles:** 0 · **verdict:** `POOL-BLOCKED`
