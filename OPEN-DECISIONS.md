@@ -3,7 +3,6 @@
 One block per 👤 row. Five fields, every one required — a decision brief with a missing field renders as `MISSING` on his page.
 
 None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its underlying cause (`ruff format --check` failing on 54 files on `main`) was fixed in the same build cycle with `ruff format agent_reach tests`, so no ruling was needed. See `PROJECT-LEDGER.md` (`OI-0012`, `WITHDRAWN`) and `LEDGER-ARCHIVE.md` for evidence.
-
 ## DEC-0024 — Will you open https://github.com/petebeke/Agent-Reach/actions and click the one-time 'I understand my workflows, go ahead and…?
 
 <!-- park-key: gh-actions-fork-enable-agent-reach -->
@@ -13,10 +12,6 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **Your options:** A) Click the banner at https://github.com/petebeke/Agent-Reach/actions (~1 click, 10s) -> OI-0018/OI-0021 finish inside PR #1 with no further action from you. B) Leave Actions disabled -> PRJ-002's own DoD second clause ('a Checks-tab URL or screenshot ... cannot be simulated locally') goes unmet and the project closes PARTIAL, not DONE.
 **The moment you answer:** I open PR #1's Checks tab, confirm the lint job is red, copy its URL, revert agent_reach/_ci_lint_demo.py, push, confirm the same check goes green, close PR #1 with --delete-branch, and mark OI-0018/OI-0021/PRJ-002 DONE with the Checks URL as evidence.
 
-
-
-
-
 ## DEC-0027 — Should it be dropped, re-scoped, or do you want to unblock it yourself?
 
 **Row:** OI-0027 (PRJ-002)
@@ -24,18 +19,6 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **What is true right now:** PRJ-002 is "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…". the remedy ladder is spent for CLEAN-NOOP after 8 prior cycle(s) (3 re-escalation(s) of the same incident) and keeps producing nothing.
 **Your options:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent.
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## DEC-0034 — Should it be dropped, re-scoped, or do you want to unblock it yourself?
 
@@ -109,14 +92,6 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **Your options:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent.
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
 
-## DEC-0045 — How do you want it handled?
-
-<!-- park-key: heal:Agent-Reach:DEAD -->
-**Row:** OI-0045 (PRJ-002)
-**Clock:** not urgent, but it blocks the row above until answered
-**What is true right now:** {"stalls": 0, "deprioritised": ["PRJ-002"], "eligible": ["PRJ-002"], "buildable": 1, "has_supervisor": false, "beat_min": null}
-**Your options:** (a) I re-scope or drop the head item so the rest of the order can proceed; (b) you rule on the item; (c) switch the repo off until it is worth revisiting
-**The moment you answer:** I apply your ruling and resume the build order from where it stopped.
 
 ## Settled decisions (history)
 
@@ -221,4 +196,19 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
 
 > Decisions whose work is complete. Kept for the record; nothing here is waiting on you.
+
+## DEC-0045 — How do you want it handled?
+
+<!-- park-key: heal:Agent-Reach:DEAD -->
+**Row:** OI-0045 (PRJ-002)
+**Clock:** not urgent, but it blocks the row above until answered
+**What is true right now:** {"stalls": 0, "deprioritised": ["PRJ-002"], "eligible": ["PRJ-002"], "buildable": 1, "has_supervisor": false, "beat_min": null}
+**Your options:** (a) I re-scope or drop the head item so the rest of the order can proceed; (b) you rule on the item; (c) switch the repo off until it is worth revisiting
+**The moment you answer:** I apply your ruling and resume the build order from where it stopped.
+
+**Withdrawn:** the condition this question was raised about no longer holds, so there is nothing left for you to decide.
+
+**The probe that established that:** re-classified from a fresh survey: this repo now reads healthy, not `DEAD`, so the condition the question was raised about no longer holds. The classifier was re-run against the world, not against the incident record. Live re-check: `estate-heal.py check --unit "Agent-Reach"` -> `{"satisfied": true, "evidence": {"verdict": "REPO_BUILDING", "unit": "Agent-Reach", "period": "now", "fault": null}}`
+
+Withdrawn automatically by the loop that raised it (`park-question.py --withdraw`, key `heal:Agent-Reach:DEAD`). Row(s) restamped `WITHDRAWN`: `OI-0045`. The question and its five fields are kept above, unchanged, as the record.
 
