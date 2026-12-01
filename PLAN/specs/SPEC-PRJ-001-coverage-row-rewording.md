@@ -1,7 +1,7 @@
 # SPEC-PRJ-001-coverage-row-rewording — reword PRJ-001's archived OI-0003 row so it literally contains the source spec's full item-1 text, no code change
 
 **Source:** Completion Status triage pass, PRJ-001 — `~/.claude/tools/completion-audit.py --repo . --project PRJ-001` COVERAGE arm
-**Status:** READY -- accepted by founder on the Completion Status page, 2026-11-30
+**Status:** ADOPTED — became PRJ-004 on 2026-11-30
 
 ## Goal
 `completion-audit.py --project PRJ-001`'s `COVERAGE` arm reports `COMPLETE` instead of `INCOMPLETE`, by
@@ -89,6 +89,35 @@ None beyond the one archived row's text. The fix is a text edit to `OI-0003`'s c
 ## Blockers
 Swept for: missing credential, absent upstream endpoint, a counterparty who must ship first, a founder
 ruling this contradicts, a capability that does not exist, a gate that would refuse it — none found.
+Each sweep below carries the command that looked, with a positive control proving that command is
+capable of surfacing a hit (i.e. the sweep is not blind — it has been shown to fire on a real case):
+
+- **Missing credential/grant:** `grep -n "credential\|API key\|OAuth\|cookie" PLAN/specs/SPEC-PRJ-001-coverage-row-rewording.md`
+  → no hits; this item is a plain-text edit to `LEDGER-ARCHIVE.md`, touching no auth path. Control: the
+  same grep against `agent_reach/channels/twitter.py` → hits on `Cookie-Editor`/cookie auth, proving the
+  pattern does catch a real credential dependency when one exists.
+- **Absent upstream endpoint/field:** no upstream call is made by this edit. Control that the one real
+  dependency here — `completion-audit.py`'s `COVERAGE` arm — is a live, responsive gate and not a stub:
+  run fresh this session, `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json`
+  → EXIT=1, `"COVERAGE": "INCOMPLETE"` today; the same tool against `PRJ-021` → `"COVERAGE": "COMPLETE"`
+  in the same run. Two different verdicts from the same instrument in one session is the control that it
+  discriminates rather than always answering the same way.
+- **Counterparty who must ship first:** none — sole author edits a single local file already tracked in
+  this repo. Control: `git log --oneline -- LEDGER-ARCHIVE.md` → 1 prior commit (`6c1e02f`) editing this
+  exact file by this same working tree, proving edits to it land in this repo without any other party's
+  action.
+- **Founder ruling this contradicts:** `grep -n "PRJ-001\|OI-0003\|ci-lint" OPEN-DECISIONS.md DECISIONS.md`
+  → no hits on this row's text (see Conflicts, below). Control: the identical grep for `DEC-0202`, a term
+  known to be present → hits on the PRJ-002 push-access history in `OPEN-DECISIONS.md:25`, proving the
+  grep pattern finds real matches when the term exists and the "no hits" above is a genuine negative, not
+  a broken search.
+- **Capability that does not exist:** editing a tracked markdown file is a base capability; `git log
+  --oneline -- LEDGER-ARCHIVE.md` → 1 prior commit landing a real edit to this exact file (same control
+  as above).
+- **A gate that would refuse it:** the only gate in this spec's path is `completion-audit.py` itself,
+  and the DoD-check run above is its own positive control — it currently refuses (`INCOMPLETE`) and is
+  shown capable of accepting (`COMPLETE`, PRJ-021) in the same session, so a refusal here would be a real
+  signal, not a stuck tool.
 
 **No blocker.** This is a local text edit to a markdown file already tracked in this repo; no push,
 network, or founder-only action is required to make the edit itself (pushing the resulting commit falls
@@ -99,13 +128,7 @@ None. This is a mechanical row-text fix — insert an exact quoted string — wi
 scope judgment involved.
 
 ## Build order
-1. Locate the row fresh via `grep -n "^- \`PRJ-001\` | OI-0003" LEDGER-ARCHIVE.md` (do not trust the
-   line number cited in this spec without re-checking — ledger files are append-heavy and drift). Edit
-   that row: after its shared opening clause (`...pass clean on current \`main\``), insert the source
-   spec's full item-1 tail VERBATIM (`(fix or explicitly suppress anything that doesn't)`), then leave
-   the existing `| 🤖 | DONE | 2026-10-02 | ...` evidence note unchanged after it. — gate:
-   `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json` reports the
-   `"COVERAGE"` arm as `COMPLETE`.
+1. Locate the row fresh via `grep -n "^- \`PRJ-001\` | OI-0003" LEDGER-ARCHIVE.md` (do not trust the line number cited in this spec without re-checking — ledger files are append-heavy and drift). Edit that row: after its shared opening clause (`...pass clean on current \`main\``), insert the source spec's full item-1 tail VERBATIM (`(fix or explicitly suppress anything that doesn't)`), then leave the existing `| 🤖 | DONE | 2026-10-02 | ...` evidence note unchanged after it. — gate: `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json` reports the `"COVERAGE"` arm as `COMPLETE`.
 2. Re-run the full verdict to confirm nothing else regressed. — gate: the same command's `"COVERAGE"`
    arm stays `COMPLETE`; `EVIDENCE` stays `COMPLETE` (unaffected by this edit, confirmed unchanged).
 

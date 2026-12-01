@@ -1,0 +1,21 @@
+{
+  "spec": "SPEC-PRJ-001-coverage-row-rewording",
+  "attempts": [
+    {
+      "at": "2026-11-30T20:21:36",
+      "dims_before": [
+        "BLOCKERS",
+        "ORDER"
+      ],
+      "dims": [],
+      "rc": 0,
+      "account": "acct-03",
+      "diagnosis": "Both target dimensions now pass: `BLOCKERS ok` and `ORDER ok (2 step(s), each gated)`. The spec now reports \u2705 READY TO ADOPT overall.\n\nSummary of the fixes (both confined to `PLAN/specs/SPEC-PRJ-001-coverage-row-rewording.md`):\n- **BLOCKERS:** added, per swept category, the command that looked plus a positive control proving that search method actually surfaces a hit when one exists (verified each control live \u2014 e.g. `git log --oneline -- LEDGER-ARCHIVE.md` \u2192 1 real prior commit, `DEC-0202` grep \u2192 real hit in `OPEN-DECISIONS.md:25`, `completion-audit.py` giving different verdicts for PRJ-001 vs PRJ-021 in the same session).\n- **ORDER:** step 1 of \"Build order\" had its `\u2014 gate:` clause pushed onto a line-wrapped continuation, so the gate-detection regex (which checks the numbered line itself) missed it. Un-wrapped step 1 into a single physical line so the `gate:` clause is on the same line as `1.`.\n\nNo adoption status was touched, and `Status: READY` was preserved verbatim.",
+      "observed": {
+        "err": "",
+        "out": "Both target dimensions now pass: `BLOCKERS ok` and `ORDER ok (2 step(s), each gated)`. The spec now reports \u2705 READY TO ADOPT overall.\n\nSummary of the fixes (both confined to `PLAN/specs/SPEC-PRJ-001-coverage-row-rewording.md`):\n- **BLOCKERS:** added, per swept category, the command that looked plus a positive control proving that search method actually surfaces a hit when one exists (verified each control live \u2014 e.g. `git log --oneline -- LEDGER-ARCHIVE.md` \u2192 1 real prior commit, `DEC-0202` grep \u2192 real hit in `OPEN-DECISIONS.md:25`, `completion-audit.py` giving different verdicts for PRJ-001 vs PRJ-021 in the same session).\n- **ORDER:** step 1 of \"Build order\" had its `\u2014 gate:` clause pushed onto a line-wrapped continuation, so the gate-detection regex (which checks the numbered line itself) missed it. Un-wrapped step 1 into a single physical line so the `gate:` clause is on the same line as `1.`.\n\nNo adoption status was touched, and `Status: READY` was preserved verbatim.\n"
+      }
+    }
+  ],
+  "parked": false
+}
