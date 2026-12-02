@@ -3,16 +3,6 @@
 One block per 👤 row. Five fields, every one required — a decision brief with a missing field renders as `MISSING` on his page.
 
 None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its underlying cause (`ruff format --check` failing on 54 files on `main`) was fixed in the same build cycle with `ruff format agent_reach tests`, so no ruling was needed. See `PROJECT-LEDGER.md` (`OI-0012`, `WITHDRAWN`) and `LEDGER-ARCHIVE.md` for evidence.
-## DEC-0045 — … which do you want: (a) I keep trying at the back of the order, (b) I drop it, or (c) you rule on it?
-
-<!-- triage: likely-mechanical | near-identical (similarity 0.99) to another 👤 row's ask in this repo -- either the same question re-filed, or a recurring template that may want one standing policy instead of N individual asks; worth a glance before treating as a fresh decision -->
-**Row:** OI-0045 (PRJ-003)
-**Clock:** not urgent, but it blocks the row above until answered
-**What is true right now:** PRJ-003's own DoD asserts as fact that 'Agent-Reach already has its own UI' and requires work to 'ADD a new screen/section to that EXISTING UI'. This is false: Agent-Reach is a CLI + library with no web/desktop UI at all — pyproject.toml declares no web framework dependency (flask/fastapi/django/streamlit/gradio), README.md has zero mentions of login/dashboard/localhost, and the only HTML in the t
-**Your options:** (a) Keep trying PRJ-003 at the back of the order — COST: no decision needed now, but it will keep re-surfacing here unchanged if the underlying cause is never named. (b) Drop it — COST: it stays stalled with no further automatic retry until you revisit it. (c) Rule on it directly now, stating what should happen to the item — COST: requires reading its own note/instruction first, but resolves it for good.
-**The moment you answer:** I requeue the item and the order continues from where it stopped.
-
-> Decisions whose work is complete. Kept for the record; nothing here is waiting on you.
 
 ## DEC-0024 — Will you open https://github.com/petebeke/Agent-Reach/actions and click the one-time 'I understand my workflows, go ahead and…?
 
@@ -33,6 +23,15 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **Your options:** (a) Drop OI-0021 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope OI-0021 (currently: "Still blocked on OI-0018 (task dependency, unchanged) — OI-0018 itself is no longer blocked on push access (that claim was wrong, corrected above) but on the…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent.
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
 
+## DEC-0063 — Which of them should go into the build order?
+
+<!-- park-key: overnight-run:Agent-Reach:ORDER-EXHAUSTED-WORK-REMAINS -->
+<!-- triage: likely-mechanical | near-identical (similarity 1.00) to another 👤 row's ask in this repo -- either the same question re-filed, or a recurring template that may want one standing policy instead of N individual asks; worth a glance before treating as a fresh decision -->
+**Row:** OI-0063 (PRJ-002)
+**Clock:** not urgent, but it blocks the row above until answered
+**What is true right now:** The repo is NOT building. Its supervisor stands down immediately with verdict ORDER-EXHAUSTED-WORK-REMAINS, 0 cycles.
+**Your options:** (a) add one or more of the named buildable row(s) to the approved build order — COST: one line in your own order list, and the repo builds it on the next tick. (b) leave the approved order exactly as it is for now — COST: the repo keeps standing down at 0 cycles until you add something or the order itself changes.
+**The moment you answer:** The moment any of those rows is in the approved order, the repo builds it on the next tick and this question withdraws itself.
 
 ## Settled decisions (history)
 

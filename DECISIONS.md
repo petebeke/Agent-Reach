@@ -21,3 +21,16 @@
 **Unblocks.** Marking OI-0045 DROPPED removes the block on PRJ-003's build-order row and the row above it, stopping the supervisor from re-surfacing this exact false-premise question on every cycle; if a real Agent-Reach UI is later wanted, it should be filed as a new, correctly-scoped project rather than patched into this one.
 **Status:** CONFIGURED (automated default — not a founder ruling, pending your review; see
   CONFIG.md to change it).
+
+### Revisited — ruled again, later
+
+
+
+**Row:** OI-0045 · **Answered:** — · **Applied:** UNVERIFIED — ruling text recorded 2026-12-01 (unattended, apply-answers.py); this tool does not execute infra/env actions, re-probe before trusting any live-system claim in the ruling's letter
+**Ruling, verbatim:** *"Rule that PRJ-003 in its current form should be DROPPED (its own option b), not retried and not silently fixed by a session. PRJ-003 was filed mechanically by an estate-wide governance script (ui-project-governor.py, per PROJECT-LEDGER.md:1078-1098's own Source line) that assumes every repo already has a deployed UI to extend — a template assumption, not a fact checked against this specific repo. Agent-Reach's CLAUDE.md explicitly positions it as 'CLI + library... NOT a wrapper', and the verified absence of any web framework dependency or UI-related content confirms that positioning is current, not aspirational. Building a hosted UI with a login flow would be a large, deliberate product pivot — not a 'retrofit' — and nothing in PRJ-003's own definition tells a session what to do when its premise is false, so retrying it (option a) will keep producing the identical stall forever."*
+
+**The options as he was shown them:** (a) Keep trying PRJ-003 at the back of the order — COST: no decision needed now, but it will keep re-surfacing here unchanged if the underlying cause is never named. (b) Drop it — COST: it stays stalled with no further automatic retry until you revisit it. (c) Rule on it directly now, stating what should happen to the item — COST: requires reading its own note/instruction first, but resolves it for good.
+
+**Premise recorded at the time the question was raised:** PRJ-003's own DoD asserts as fact that 'Agent-Reach already has its own UI' and requires work to 'ADD a new screen/section to that EXISTING UI'. This is false: Agent-Reach is a CLI + library with no web/desktop UI at all — pyproject.toml declares no web framework dependency (flask/fastapi/django/streamlit/gradio), README.md has zero mentions of login/dashboard/localhost, and the only HTML in the t
+
+**NOT re-probed on applying.** This landed unattended, so no session verified the premise still holds. The next session executing this ruling must re-probe before acting on its letter — a ruling given against a dead premise is not an instruction.
