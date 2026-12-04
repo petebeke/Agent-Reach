@@ -83,6 +83,201 @@ the new CI job goes red on its very first run with no PR having caused it.
 
 ## Overnight runs
 
+### Run of 2026-12-03 21:02 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 19:54 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 18:52 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 17:29 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 16:14 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 15:09 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 14:05 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 12:53 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 11:41 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 10:13 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 08:38 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 07:28 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 05:32 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 04:22 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 03:02 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
 ### Run of 2026-12-02 14:51 — REMEDY-EXHAUSTED
 
 - **Cycles:** 1 · **verdict:** `REMEDY-EXHAUSTED`
