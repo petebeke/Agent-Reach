@@ -83,6 +83,32 @@ the new CI job goes red on its very first run with no PR having caused it.
 
 ## Overnight runs
 
+### Run of 2026-12-03 23:31 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-03 22:15 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
 ### Run of 2026-12-03 21:02 — ALL-ITEMS-FUTILE
 
 - **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
