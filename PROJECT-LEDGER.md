@@ -7,7 +7,7 @@
 **Page:** (set on first publish)
 **Installed:** 2026-10-01 (oil-install.py)
 **Last reconciled:** never — the first /wrap performs the first reconcile
-**Next IDs:** PRJ-001 · OI-0050 · XA-001
+**Next IDs:** PRJ-001 · OI-0051 · XA-001
 
 ## Portfolio
 
@@ -15,7 +15,7 @@
 |----|---------|--------|----|----|----|----|----|-----------|-------------|--------------|
 | PRJ-000 | Unfiled | STANDING | W0 | 0 | 0 | 0 | 0 | 0 | — | 2026-10-01 |
 | PRJ-001 | SPEC-ci-lint-typecheck-gate — Make CI actually run the check | DONE |  | 0 | 0 | 0 | 0 | 0 | — | 2026-10-02 |
-| PRJ-002 | SPEC-PRJ-001-land-ci-lint-gate — Push the already-built CI l | ACTIVE |  | 25 | 2 | 0 | 0 | 27 | 2026-10-05 | 2026-10-05 **Blocked by:** founder |
+| PRJ-002 | SPEC-PRJ-001-land-ci-lint-gate — Push the already-built CI l | ACTIVE |  | 26 | 2 | 0 | 0 | 28 | 2026-10-05 | 2026-10-05 **Blocked by:** founder |
 
 **Reconciliation:** Σ project open totals = 3 · non-terminal rows in typed tables = 3 ✅
 
@@ -82,6 +82,123 @@ the new CI job goes red on its very first run with no PR having caused it.
 **DoD last grading attempt:** DoD UNVERIFIABLE · 1 of 2 conjunct(s) ran and passed · EXIT=0 · project INCOMPLETE — coverage not met · 2026-10-11T20:16:03Z · `grep -n "ruff check\|ruff format --check\|mypy agent_reach" .github/workflows/pytest.yml`
 
 ## Overnight runs
+
+### Run of 2026-12-06 13:19 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-06 11:58 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-06 05:57 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-06 03:32 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-06 00:18 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-05 20:57 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-04 06:47 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-04 05:22 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
+
+### Run of 2026-12-04 04:15 — ALL-ITEMS-FUTILE
+
+- **Cycles:** 0 · **verdict:** `ALL-ITEMS-FUTILE`
+- **Order now:** `PRJ-002`=BLOCKED
+- **Still buildable:** `PRJ-002`
+- **Awaited job(s):** none
+
+| # | moved | commits | note |
+|---|-------|---------|------|
+
+> Written by `overnight-run.py`. Progress is measured against OBSERVABLES between cycles — the git HEAD, the order's item statuses, the ledger — never against a cycle's own account of itself, because activity is not progress.
+
 
 ### Run of 2026-12-04 03:08 — ALL-ITEMS-FUTILE
 
@@ -1890,6 +2007,7 @@ check caused by an actual violation.
 | OI-0047 | — | 👤 **PARKED 2026-12-01 — execution reached a question only you can settle, and moved on rather than stalling (RULE-L21).** **NEEDS FROM YOU:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? **WHY IT IS YOURS:** the remedy ladder is spent for CLEAN-NOOP after 33 prior cycle(s) (11 re-escalation(s) of the same incident) and keeps producing nothing. **ONCE YOU ANSWER:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again **WHAT IS TRUE RIGHT NOW:** PRJ-002 is "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…". the remedy ladder is spent for CLEAN-NOOP after 33 prior cycle(s) (11 re-escalation(s) of the same incident) and keeps producing nothing. **YOUR OPTIONS:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent. | 👤 | `OPEN` | you | **DECISION:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? |  |  | 2026-12-01 | 2026-12-01 |
 | OI-0048 | — | 👤 **PARKED 2026-12-02 — execution reached a question only you can settle, and moved on rather than stalling (RULE-L21).** **NEEDS FROM YOU:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? **WHY IT IS YOURS:** the remedy ladder is spent for CLEAN-NOOP after 34 prior cycle(s) (12 re-escalation(s) of the same incident) and keeps producing nothing. **ONCE YOU ANSWER:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again **WHAT IS TRUE RIGHT NOW:** PRJ-002 is "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…". the remedy ladder is spent for CLEAN-NOOP after 34 prior cycle(s) (12 re-escalation(s) of the same incident) and keeps producing nothing. **YOUR OPTIONS:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent. | 👤 | `OPEN` | you | **DECISION:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? |  |  | 2026-12-02 | 2026-12-02 |
 | OI-0049 | — | 👤 **PARKED 2026-12-02 — execution reached a question only you can settle, and moved on rather than stalling (RULE-L21).** **NEEDS FROM YOU:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? **WHY IT IS YOURS:** the remedy ladder is spent for CLEAN-NOOP after 35 prior cycle(s) (13 re-escalation(s) of the same incident) and keeps producing nothing. **ONCE YOU ANSWER:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again **WHAT IS TRUE RIGHT NOW:** PRJ-002 is "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…". the remedy ladder is spent for CLEAN-NOOP after 35 prior cycle(s) (13 re-escalation(s) of the same incident) and keeps producing nothing. **YOUR OPTIONS:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent. | 👤 | `OPEN` | you | **DECISION:** PRJ-002 — "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…" has exhausted every distinct remedy this estate knows for its failure class. Should it be dropped, re-scoped, or do you want to unblock it yourself? |  |  | 2026-12-02 | 2026-12-02 |
+| OI-0050 | — | 👤 **PARKED 2026-12-04 — execution reached a question only you can settle, and moved on rather than stalling (RULE-L21).** **NEEDS FROM YOU:** Agent-Reach is stuck as DEAD and the automatic remedies for that class are exhausted. How do you want it handled? **WHY IT IS YOURS:** Every remedy this loop is allowed to try has been tried once and the repo still is not building. Trying them again would be a re-run, not a new remedy, and this loop counts distinct remedies rather than attempts. **ONCE YOU ANSWER:** I apply your ruling and resume the build order from where it stopped. **WHAT IS TRUE RIGHT NOW:** {"stalls": 0, "deprioritised": ["PRJ-002"], "eligible": ["PRJ-002"], "buildable": 1, "has_supervisor": false, "beat_min": null} **YOUR OPTIONS:** (a) I re-scope or drop the head item so the rest of the order can proceed; (b) you rule on the item; (c) switch the repo off until it is worth revisiting Raised while working `OI-0018`. · 🔁 WITHDRAWN 2026-12-06: re-classified from a fresh survey: this repo now reads healthy, not `DEAD`, so the condition the question was raised about no longer holds. The classifier was re-run against the world, not against the incident record. Live re-check: `estate-heal.py check --unit "Agent-Reach"` -> `{"satisfied": true, "evidence": {"verdict": "REPO_BUILDING", "unit": "Agent-Reach", "period": "now", "fault": null}}` | 👤 | `WITHDRAWN` | you | **DECISION:** Agent-Reach is stuck as DEAD and the automatic remedies for that class are exhausted. How do you want it handled? |  |  | 2026-12-04 | 2026-12-04 |
 
 **DoD check:**
 ```

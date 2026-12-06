@@ -68,8 +68,6 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **Your options:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent.
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
 
-
-
 ## DEC-0043 — Should it be dropped, re-scoped, or do you want to unblock it yourself?
 
 **Row:** OI-0043 (PRJ-002)
@@ -117,6 +115,7 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **What is true right now:** PRJ-002 is "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…". the remedy ladder is spent for CLEAN-NOOP after 35 prior cycle(s) (13 re-escalation(s) of the same incident) and keeps producing nothing.
 **Your options:** (a) Drop PRJ-002 — COST: its cycles stop being spent estate-wide, and whatever is still sitting unfiled or unbuilt in it stays that way. (b) Re-scope PRJ-002 (currently: "A PR opened against the real GitHub repo (github.com/Panniantong/Agent-Reach) that fails `ruff check`, `ruff format --check`, or `mypy agent_reach` shows a red CI check in GitHub's own PR UI — the original PRJ-001 goal, which remains unmet until GitHub itself actually carries the workflow, not just…") — COST: narrow what it is allowed to hold or attempt, so a remedy this estate already knows can actually clear it; needs a read from you on the new scope. (c) Tell me what to try — COST: you name a remedy, I run it, and it counts as a genuinely new attempt rather than a repeat of one already spent.
 **The moment you answer:** the item is re-queued and built normally — the withhold clears itself the moment it produces real output again
+
 
 ## Settled decisions (history)
 
@@ -246,4 +245,20 @@ None open. `DEC-0012` (the only one filed) was withdrawn 2026-10-02 — its unde
 **The probe that established that:** re-classified from a fresh survey: this repo now reads healthy, not `DEAD`, so the condition the question was raised about no longer holds. The classifier was re-run against the world, not against the incident record. Live re-check: `estate-heal.py check --unit "Agent-Reach"` -> `{"satisfied": true, "evidence": {"verdict": "REPO_BUILDING", "unit": "Agent-Reach", "period": "now", "fault": null}}`
 
 Withdrawn automatically by the loop that raised it (`park-question.py --withdraw`, key `heal:Agent-Reach:DEAD`). Row(s) restamped `WITHDRAWN`: `OI-0045`. The question and its five fields are kept above, unchanged, as the record.
+
+## DEC-0050 — How do you want it handled?
+
+<!-- park-key: heal:Agent-Reach:DEAD -->
+<!-- triage: likely-mechanical | near-identical (similarity 1.00) to another 👤 row's ask in this repo -- either the same question re-filed, or a recurring template that may want one standing policy instead of N individual asks; worth a glance before treating as a fresh decision -->
+**Row:** OI-0050 (PRJ-002)
+**Clock:** not urgent, but it blocks the row above until answered
+**What is true right now:** {"stalls": 0, "deprioritised": ["PRJ-002"], "eligible": ["PRJ-002"], "buildable": 1, "has_supervisor": false, "beat_min": null}
+**Your options:** (a) I re-scope or drop the head item so the rest of the order can proceed; (b) you rule on the item; (c) switch the repo off until it is worth revisiting
+**The moment you answer:** I apply your ruling and resume the build order from where it stopped.
+
+**Withdrawn:** the condition this question was raised about no longer holds, so there is nothing left for you to decide.
+
+**The probe that established that:** re-classified from a fresh survey: this repo now reads healthy, not `DEAD`, so the condition the question was raised about no longer holds. The classifier was re-run against the world, not against the incident record. Live re-check: `estate-heal.py check --unit "Agent-Reach"` -> `{"satisfied": true, "evidence": {"verdict": "REPO_BUILDING", "unit": "Agent-Reach", "period": "now", "fault": null}}`
+
+Withdrawn automatically by the loop that raised it (`park-question.py --withdraw`, key `heal:Agent-Reach:DEAD`). Row(s) restamped `WITHDRAWN`: `OI-0050`. The question and its five fields are kept above, unchanged, as the record.
 
