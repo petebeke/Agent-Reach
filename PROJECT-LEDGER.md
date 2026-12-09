@@ -83,8 +83,8 @@ mypy agent_reach
 Run this on current `main` BEFORE wiring it into CI — if any of the three already fails on `main` as-is,
 that failure must be fixed (or the specific rule intentionally suppressed in `pyproject.toml`) first, or
 the new CI job goes red on its very first run with no PR having caused it.
-**DoD status:** DoD UNVERIFIABLE · 1 of 2 conjunct(s) ran and passed · EXIT=0 · 2026-12-09T05:40:04Z · `grep -n "ruff check\|ruff format --check\|mypy agent_reach" .github/workflows/pytest.yml`
-**DoD last grading attempt:** DoD UNVERIFIABLE · 1 of 2 conjunct(s) ran and passed · EXIT=0 · 2026-12-09T05:40:04Z · `grep -n "ruff check\|ruff format --check\|mypy agent_reach" .github/workflows/pytest.yml`
+**DoD status:** DoD UNVERIFIABLE · 1 of 2 conjunct(s) ran and passed · EXIT=0 · 2026-12-09T10:41:37Z · `grep -n "ruff check\|ruff format --check\|mypy agent_reach" .github/workflows/pytest.yml`
+**DoD last grading attempt:** DoD UNVERIFIABLE · 1 of 2 conjunct(s) ran and passed · EXIT=0 · 2026-12-09T10:41:37Z · `grep -n "ruff check\|ruff format --check\|mypy agent_reach" .github/workflows/pytest.yml`
 
 ## Build order — COMPLETED (archive)
 
@@ -1395,8 +1395,8 @@ on this machine, never pushed), AND a real PR opened against the GitHub repo wit
 violation shows a failing `lint` check in the GitHub Checks UI (a Checks-tab URL or screenshot as
 evidence — this cannot be simulated locally; there is no `act`/local CI runner available in this
 environment, as the original spec's own Blockers section already noted).
-**DoD status:** DoD UNVERIFIABLE · not checked · EXIT=n/a · project INCOMPLETE — evidence, coverage not met · 2026-12-09T05:40:04Z · `git show origin/main:.github/workflows/pytest.yml | grep -n "ruff check\|ruff format --check\|mypy agent_reach"`
-**DoD last grading attempt:** DoD UNVERIFIABLE · not checked · EXIT=n/a · project INCOMPLETE — evidence, coverage not met · 2026-12-09T05:40:04Z · `git show origin/main:.github/workflows/pytest.yml | grep -n "ruff check\|ruff format --check\|mypy agent_reach"`
+**DoD status:** DoD UNVERIFIABLE · not checked · EXIT=n/a · project INCOMPLETE — evidence, coverage not met · 2026-12-09T10:41:37Z · `git show origin/main:.github/workflows/pytest.yml | grep -n "ruff check\|ruff format --check\|mypy agent_reach"`
+**DoD last grading attempt:** DoD UNVERIFIABLE · not checked · EXIT=n/a · project INCOMPLETE — evidence, coverage not met · 2026-12-09T10:41:37Z · `git show origin/main:.github/workflows/pytest.yml | grep -n "ruff check\|ruff format --check\|mypy agent_reach"`
 
 # PRJ-003 — UI & live verification coverage
 
@@ -1446,7 +1446,7 @@ resembling them at all"`, naming the missing tail verbatim: `"Confirm \`ruff che
 --check\`, \`mypy agent_reach\` all pass clean on current \`main\` (fix or explicitly suppress anything
 that doesn't)"`.
 **DoD status:** DoD FAIL · not met · EXIT=1 · 2026-12-01T03:39:16Z · `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json`
-**DoD last grading attempt:** DoD UNVERIFIABLE · not checked · EXIT=2 · 2026-12-09T05:40:04Z · `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json`
+**DoD last grading attempt:** DoD UNVERIFIABLE · not checked · EXIT=2 · 2026-12-09T10:41:37Z · `python3 ~/.claude/tools/completion-audit.py --repo . --project PRJ-001 --json`
 
 This is a genuine, still-failing check today, re-run fresh — not a stale prior reading. Positive control
 that the instrument itself is sound (not broken estate-wide): `python3 ~/.claude/tools/completion-audit.py
